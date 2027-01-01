@@ -7,9 +7,9 @@ Regras: um tema por artigo; antes de escrever, conferir em /diario/ que não exi
 (ver a lista em sitemap.xml); marcar aqui como FEITO com a data e o slug.
 
 ## A escrever (ordem de prioridade)
-1. Escolas particulares em bento gonçalves: o que a família quer saber quando busca isso (busca: "escolas particulares em bento gonçalves" — 30 impressões, posição 5, do Search Console)
-2. Junior kindergarten: o que a família quer saber quando busca isso (busca: "junior kindergarten" — 25 impressões, posição 7, do Search Console)
-3. Como escolher escola bilíngue: o que a família quer saber quando busca isso (busca: "como escolher escola bilíngue" — 23 impressões, posição 24, do Search Console)
+1. Junior kindergarten: o que a família quer saber quando busca isso (busca: "junior kindergarten" — 25 impressões, posição 7, do Search Console)
+2. Como escolher escola bilíngue: o que a família quer saber quando busca isso (busca: "como escolher escola bilíngue" — 23 impressões, posição 24, do Search Console)
+3. International school: o que a família quer saber quando busca isso (busca: "international school" — 141 impressões, posição 13, do Search Console)
 
 ## Feitos
 - 2026-09-15 — /diario/inscricao-creche-bento-goncalves-como-funciona/ (inscrição creche bento gonçalves)
@@ -21,3 +21,4 @@ Regras: um tema por artigo; antes de escrever, conferir em /diario/ que não exi
 - 2026-11-15 — /diario/pre-escola-bento-goncalves-4-5-anos/ (Pré-escola em Bento: o que a criança de 4 e 5 anos precisa ter antes d)
 - 2026-12-02 — /diario/tempo-integral-como-e-a-tarde-bento-goncalves/ (Escola de tempo integral em Bento Gonçalves: como é a tarde de verdade)
 - 2026-12-16 — /diario/senior-kindergarten-o-que-e-bento-goncalves/ (Senior kindergarten: o que a família quer saber quando busca isso (bus)
+- 2027-01-01 — /diario/escolas-particulares-bento-goncalves-o-que-comparar/ (Escolas particulares em bento gonçalves: o que a família quer saber qu)
